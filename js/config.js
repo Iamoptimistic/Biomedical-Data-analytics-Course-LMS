@@ -1,7 +1,7 @@
 /* Paste your Supabase Project URL and anon/public key below.
    Never put the service_role key in this file. */
-const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL = 'https://pehkzbfvmdextyocldjh.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_SCLQuI02KhK58EGOhLTtFg_i93fiPbm';
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 const COURSE_NAME = 'Biomedical Data Analytics';
 const COURSE_FACILITATOR = 'Dr. Mobolaji Abdulateef Ayoola';
